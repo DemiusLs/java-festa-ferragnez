@@ -16,7 +16,7 @@ public class CheckGuest {
         scan.close();
         boolean isInList = false;
 
-
+/* 
         for ( int i = 0 ; i < guestList.length ; i++ ){
             if(person.trim().toUpperCase().equals(guestList[i].toUpperCase())){
 
@@ -25,10 +25,24 @@ public class CheckGuest {
                 break;
             }
         }
+*/
+        int index = 0 ;
+         while(index < guestList.length && !isInList ){
+
+            if(person.trim().toUpperCase().equals(guestList[index].toUpperCase())){
+                System.out.println( "Benvenuto " + guestList[index] + " alla festa dei Ferragnez" );
+                isInList = true;
+
+            }else{
+                index++;
+            }
+       }
 
        if (!isInList)  System.out.println( "Mi spiace ma non sei in lista" );
 
+        
 
+      
 
     }
 }
